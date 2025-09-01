@@ -22,7 +22,7 @@ class _AppState extends State<App> {
     return Container(
       child: Container(
         width: MediaQuery.of(context).size.width,
-        child: RaisedButton(
+        child: ElevatedButton(
           color: Colors.white,
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.center,
